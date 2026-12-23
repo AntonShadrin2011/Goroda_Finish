@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <title>Города Финишь</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Сыграем в</p>
+          <h1>Города</h1>
+        </div>
+        <button id="new-game" class="secondary-button" type="button">Новая игра</button>
+      </header>
+
+      <section class="scorebar" aria-label="Счёт">
+        <div>
+          <span>Ваш счёт</span>
+          <strong id="player-score">0</strong>
+        </div>
+        <div class="round">
+          <span>Раунд</span>
+          <strong id="round-number">1</strong>
+        </div>
+        <div>
+          <span>Соперник</span>
+          <strong id="bot-score">0</strong>
+        </div>
+      </section>
+
+      <section id="message" class="message" aria-live="polite">
+        Назовите первый город
+      </section>
+
+      <section class="board" aria-label="Названные города">
+        <div id="history" class="history"></div>
+      </section>
+
+      <form id="city-form" class="city-form" autocomplete="off">
+        <label for="city-input">Ваш город</label>
+        <div class="input-row">
+          <input
+            id="city-input"
+            name="city"
+            type="text"
+            placeholder="Например: Москва"
+            required
+          />
+          <button id="submit-button" type="submit">Назвать</button>
+        </div>
+      </form>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
